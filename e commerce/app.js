@@ -4,21 +4,25 @@ var allProducts = {
 
         ponds: {
             "face wash": {
+                name:"Ponds Face Wash",
                 img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCoNVAHKIETsUPbG7fbi1DHGhLAELj49D3N0CuyVXIJ5DOuE5-YX0RSuI&s=10",
                 description: "Pond's offers several daily facial cleansers targeting dullness, excess oil, acne, and hydration, making it easy to match a formula to your skin type.",
                 price: "500"
             },
             "sun screen": {
+                name:"Ponds Glowing Sunscreen",
                 img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwIs0449T2NibGj5PQEihlnT0h6yayuwz9bgmo6hLjcg&s=10",
                 description: "The Pond's UV Miracle Protect & Repair SPF 50 PA++++ range is the primary Pond's sunscreen lineup available across Pakistan, offering lightweight, no-white-cast formulas tailored to different skin concerns",
                 price: "700"
             },
             "moisturizer": {
+                name:"Ponds Moisturizer",
                 img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSICm3g-RxyZpWJ0mz6MJfFMZBx3q6kl4AhKZEhDxbRKw&s=10",
                 description: "Pond's offers several popular moisturizers in Pakistan tailored to different skin types and seasons, ranging from oil-free gels to rich creams.",
                 price: "1000"
             },
             "serums": {
+                name:"Ponds Glowing Skin",
                 img: "https://foodpanda.dhmedia.io/image/darkstores/nv-global-catalog/pk/0aa822bc-c5f8-454f-840f-4c330daaea36.jpg?height=480",
                 description: "",
                 price: "2000"
@@ -346,3 +350,39 @@ var allProducts = {
 
 var cardContainer = document.getElementById("cardContainer")
 
+for (var category in allProducts) {
+    // console.log(allProducts[category])
+
+    for (var brands in allProducts[category]) {
+        console.log(allProducts[category][brands])
+
+        for (var items in allProducts[category][brands]) {
+            console.log(allProducts[category][brands][items])
+
+            var pro = allProducts[category][brands][items]
+
+                cardContainer.innerHTML += `
+                  <div class="col-md-4 col-lg-3 mb-4 py-5">
+                <div class="card h-100 text-center">
+    <img src="${pro.img}" class="card-img-top imgg" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">${pro.name}</h5>
+      <p class="card-text">${pro.description}</p>
+    </div>
+    <h6 class="">${brands}</h6>
+    <div class="card-footer py-3">
+      <small class="text-body-secondary d-flex justify-content-between">
+        <span class="pt-2">Price: ${pro.price}-Rs</span>
+        <button class="btn btn-success">Add to Cart</button></small>
+    </div>
+    </div>
+  </div>`
+            }
+        }
+    }
+
+
+
+
+            
+    
