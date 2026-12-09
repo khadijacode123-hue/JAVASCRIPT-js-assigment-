@@ -1,0 +1,30 @@
+.product-img {
+    height: 220px;
+    width: 100%;
+    object-fit: contain;
+    padding: 10px;
+}
+
+.card-img-top {
+    height: 300px;
+    object-fit: contain;
+}
+
+/* body, .navbar{
+    background-color: rgb(12, 74, 74);
+} */
+#sidebar {
+    background-color: antiquewhite;
+    border-radius: 5px;
+    color: rgb(253, 6, 39);
+    height: max-content;
+}
+
+#sidebar .btn {
+    border-bottom: 3px solid #DF1A33;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    background-color: #DF1A33;
+    color: wheat;
+
+}

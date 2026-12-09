@@ -18,21 +18,22 @@
     <div class="container-fluid">
       <!-- <a class="navbar-brand">Navbar</a> -->
       <a class="navbar-brand fw-bold d-flex align-items-center text-light " href="#">
-        <img src="img/nav/nav bg remove.png" alt="Logo" width="66" height="60" class="d-inline-block align-text-top me-3">
+        <img src="img/nav/nav bg remove.png" alt="Logo" width="66" height="60"
+          class="d-inline-block align-text-top me-3">
         E-Commerce
       </a>
 
       <form class="d-flex" role="search">
 
-      <select name="" id="productMenu" class="btn btn-outline-light me-3" onchange="productChange()">
-        <!-- <option value="">Select Product</option> -->
-      </select>
-      <select name="" id="categoryMenu" class="btn btn-outline-light me-3" onchange="filterProducts()">
-        <option value="" class="">Select Category</option>
-      </select>
-      <button type="submit" class="btn btn-outline-success">Search</button>
+        <select name="" id="productMenu" class="btn btn-outline-light me-3" onchange="productChange()">
+          <!-- <option value="">Select Product</option> -->
+        </select>
+        <select name="" id="categoryMenu" class="btn btn-outline-light me-3" onchange="filterProducts()">
+          <option value="" class="">Select Category</option>
+        </select>
+        <button type="submit" class="btn btn-outline-success">Search</button>
 
-    </form>
+      </form>
 
     </div>
   </nav>
@@ -70,9 +71,11 @@
   <!-- containerrr -->
 
   <div class="container">
-    <div class="row" id="cardContainer">
-       <div id="sidebar" class="col-3 mt-4 p-4"></div>
-
+    <div class="row">
+      <div class="col">
+        <div id="cardContainer" class="row row-cols-1 row-cols-md-3 g-4"></div>
+      </div>
+      <div class="col-3 mt-4 p-4" id="sidebar"></div>
     </div>
   </div>
 

@@ -24,7 +24,7 @@ var allProducts = {
             "serums": {
                 name: "Ponds Glowing Skin",
                 img: "https://foodpanda.dhmedia.io/image/darkstores/nv-global-catalog/pk/0aa822bc-c5f8-454f-840f-4c330daaea36.jpg?height=480",
-                description: "",
+                description: "Glowing serum",
                 price: "2000"
             }
         },
