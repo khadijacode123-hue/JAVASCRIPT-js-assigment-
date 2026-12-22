@@ -73,4 +73,28 @@ function renderPost() {
     }
 
 }
+
+function deletePost(index) {
+    var allPost = JSON.parse(localStorage.getItem("post"))
+    allPost.splice(index, 1)
+    localStorage.setItem("post", JSON.stringify(allPost))
+    renderPost()
+}
+
+function editPost(index) {
+    var allPost = JSON.parse(localStorage.getItem("post"))
+    var title = document.getElementById("title")
+    var desc = document.getElementById("desc")
+    title.value = allPost[index].inpTitle
+    // console.log(title.value = allPost[index].inpTitle)
+    desc.value = allPost[index].inpDesc
+    // console.log(desc.value = allPost[index].inpDesc)
+    cardBg = allPost[index].img
+    // console.log(cardBg = allPost[index].img)
+    // console.log(allPost[index])
+    allPost.splice(index, 1)
+    // console.log(allPost.splice(index, 1))
+    localStorage.setItem("post", JSON.stringify(allPost))
+    renderPost()
+}
 renderPost()
